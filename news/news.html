@@ -1,9 +1,26 @@
-<div class="main-content h-full w-full">
+<div class="main-content h-full w-full overflow-y-auto">
     <div 
-      class="banner w-full bg-blue-500 flex flex-row p-2 items-center justify-center sticky top-0 shadow-xl">
-        <p class="text-white font-bold text-4xl">The Hadi Post</p>
+      class="banner w-full bg-blue-500 grid grid-cols-[1fr_auto_1fr] p-2 items-center justify-center sticky top-0 shadow-xl sticky top-0">
+        <button class="bg-none justify-self-start ps-4 hidden">
+          <i class="text-white font-bold bi bi-arrow-90deg-left"></i>
+        </button>
+        <p class="text-white font-bold text-4xl col-start-2">The Post</p>
     </div>
 
-    <div class="page bg-gray-300/40 h-full w-full">
+    <div class="page bg-gray-300/40 h-full w-full p-4">
     </div>
 </div>
+
+<template id="news-template">
+  <div class="grid grid-cols-4 auto-rows-auto gap-4"></div>
+
+  <div class="news-card rounded-xl bg-blue-500 p-2 w-full h-full col-span-4">
+    <div class="card-content flex flex-row gap-4 items-center px-2">
+      <img src="/"/>
+      <div class="text flex flex-col overflow-hidden text-white">
+        <div class="title font-bold text-xl truncate w-full"></div>
+        <div class="subtitle font-thin text-lg truncate w-full"></div>
+      </div>
+    </div>
+  </div>
+</template>

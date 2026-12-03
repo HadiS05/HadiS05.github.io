@@ -287,6 +287,7 @@ const loadProgram = async function (program) {
                 const script = document.createElement("script");
                 script.classList.add(programId);
                 script.textContent = programJs;
+                script.type = "module";
                 programHtml.append(script);
             }
 
